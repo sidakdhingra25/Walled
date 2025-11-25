@@ -42,7 +42,7 @@ const DesktopCanvas = (props: Props): ReactElement => {
       const dataUrl = canvas.toDataURL("image/png");
       const link = document.createElement("a");
       link.href = dataUrl;
-      link.download = "Walled-it-wallpaper.png";
+        link.download = "Walled-wallpaper.png";
       link.click();
 
       disableDesktopStandard(canvasRef);
